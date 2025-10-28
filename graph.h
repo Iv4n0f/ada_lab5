@@ -29,3 +29,6 @@ void graph_show(Graph G);
 void graph_destroy(Graph G);
 void graph_remove_arc(Graph G, vertex v, vertex w);
 int graph_undir(Graph G);
+void graph_dfs(Graph G);
+Graph graph_read_from_file(const char *filename);
+void graph_dfs_iter(Graph G);

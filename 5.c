@@ -2,19 +2,14 @@
 #include "graph.h"
 
 int main(void) {
-  Graph G = graph_init(4);
+  Graph G = graph_read_from_file("5.graph");
 
-  graph_insert_arc(G, 0, 1);
-  graph_insert_arc(G, 1, 2);
-  graph_insert_arc(G, 2, 3);
-
-  printf("Grafo antes de liberar:\n");
+  printf("Lista de adyacencia:\n");
   graph_show(G);
+
+  printf("\nRecorrido DFS con seguimiento:\n");
+  graph_dfs(G);
 
   graph_destroy(G);
-  printf("Memoria liberada correctamente\n");
-  // graph_show dara segmentation fault
-  graph_show(G);
-
   return 0;
 }
